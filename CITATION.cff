@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this benchmark in your research, please cite it as below."
+title: "embodied-multijoint-so3-bench: 26-DOF Embodied Multi-Joint SO(3) Physics Benchmark"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: "Lam"
+    given-names: "Minh Chien"
+    affiliation: "University of Technology and Education - The University of Danang (UTE-UDN)"
+    orcid: "[ORCID_ID]"
+keywords:
+  - embodied-ai
+  - multi-joint-control
+  - physics-benchmark
+  - so3-dynamics
+  - coulomb-friction

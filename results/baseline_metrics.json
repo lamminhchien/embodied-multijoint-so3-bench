@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "steps": 600,
+  "num_envs": 32,
+  "device": "cuda",
+  "terrain_seam_err": 0.0,
+  "mirror_parity_err": 1.19e-07,
+  "limb_severance_recovery_pct": 100.0,
+  "severed_max_torque": 0.0,
+  "baselines": {
+    "ZeroPriorPD": {
+      "controller": "ZeroPriorPD",
+      "nan_count": 0,
+      "fling_air_pct": 0.0,
+      "active_legs_mean": 4.718,
+      "leg_duty_min_pct": 49.557,
+      "mean_total_dist": 29.029,
+      "energy_dissipation_W": 449588.295,
+      "step_time_ms": 26.7484,
+      "flops": {
+        "flops_per_tick": 0,
+        "transcendental_ops": 0,
+        "params": 0
+      }
+    },
+    "PadeRationalMLP": {
+      "controller": "PadeRationalMLP",
+      "nan_count": 0,
+      "fling_air_pct": 0.0,
+      "active_legs_mean": 4.611,
+      "leg_duty_min_pct": 45.339,
+      "mean_total_dist": 35.285,
+      "energy_dissipation_W": 519041.51,
+      "step_time_ms": 29.6396,
+      "flops": {
+        "flops_per_tick": 191492,
+        "transcendental_ops": 0,
+        "params": 47642
+      }
+    }
+  }
+}
