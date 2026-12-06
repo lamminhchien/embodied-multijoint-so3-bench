@@ -7,7 +7,7 @@ authors:
   - family-names: "Lam"
     given-names: "Minh Chien"
     affiliation: "University of Technology and Education - The University of Danang (UTE-UDN)"
-    orcid: "[ORCID_ID]"
+    orcid: "https://orcid.org/0009-0009-7275-7911"
 keywords:
   - embodied-ai
   - multi-joint-control
